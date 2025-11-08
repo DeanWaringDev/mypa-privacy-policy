@@ -1,10 +1,10 @@
-# Privacy Policy for GoalGlide
+# Privacy Policy for My PA
 
 **Last Updated: November 8, 2025**
 
 ## Introduction
 
-GoalGlide ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the GoalGlide mobile application (the "App").
+My PA ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the My PA mobile application (the "App").
 
 ## Information We Collect
 
@@ -67,7 +67,7 @@ The app does not integrate with third-party analytics, advertising, or data coll
 
 ## Children's Privacy
 
-GoalGlide is suitable for users of all ages. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
+My PA is suitable for users of all ages. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
 
 ## Changes to This Privacy Policy
 
@@ -91,7 +91,7 @@ If you have questions about this Privacy Policy or our privacy practices, please
 
 **Email**: deanwaringdev@gmail.com  
 **Developer**: Dean Waring  
-**Project**: GoalGlide Personal Assistant App
+**Project**: My PA Personal Assistant App
 
 ## Legal Compliance
 
@@ -103,11 +103,11 @@ This privacy policy complies with:
 
 ## Summary
 
-GoalGlide is designed with privacy in mind:
+My PA is designed with privacy in mind:
 - ✅ All personal data stays on your device
 - ✅ No cloud storage or external data transmission
 - ✅ You maintain complete control over your information
 - ✅ No third-party data sharing or advertising
 - ✅ Simple, transparent privacy practices
 
-By using GoalGlide, you acknowledge that you have read and understood this Privacy Policy.
+By using My PA, you acknowledge that you have read and understood this Privacy Policy.
